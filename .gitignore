@@ -1,0 +1,40 @@
+# Результаты сборки
+Win64/
+Win32/
+Dist/
+*.dcu
+*.exe
+*.map
+*.rsm
+*.dsk
+*.bkm
+*.stat
+*.todo
+*.cfg
+*.dof
+*.local
+*.identcache
+*.tvsconfig
+*.skincfg
+
+# Ресурс с иконкой и версией собирается из CompCleaner.rc
+/CompCleaner.RES
+
+# Настройки и журнал программы лежат рядом с exe
+*.ini
+*.log
+*.download
+*.new
+*.old
+
+# Среда разработки и система
+__history/
+__recovery/
+__pycache__/
+*.pyc
+.vs/
+.idea/
+.vscode/
+*.~*
+Thumbs.db
+Desktop.ini

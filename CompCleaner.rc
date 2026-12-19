@@ -1,0 +1,27 @@
+﻿MAINICON ICON "CompCleaner.ico"
+
+1 24 "CompCleaner.manifest"
+
+1 VERSIONINFO
+FILEVERSION 0,9,1,0
+PRODUCTVERSION 0,9,1,0
+FILEOS 0x4
+FILETYPE 0x1
+BEGIN
+  BLOCK "StringFileInfo"
+  BEGIN
+    BLOCK "040904E4"
+    BEGIN
+      VALUE "FileDescription", "CompCleaner\0"
+      VALUE "FileVersion", "0.9.1.0\0"
+      VALUE "InternalName", "CompCleaner\0"
+      VALUE "OriginalFilename", "CompCleaner.exe\0"
+      VALUE "ProductName", "CompCleaner\0"
+      VALUE "ProductVersion", "0.9.1.0\0"
+    END
+  END
+  BLOCK "VarFileInfo"
+  BEGIN
+    VALUE "Translation", 0x409, 1252
+  END
+END
